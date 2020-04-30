@@ -1,8 +1,6 @@
 ## Backpress
 
 
-`
-
 Flux.just(1, 2, 3, 4)
   .log()
   .subscribe(new Subscriber<Integer>() {
@@ -30,6 +28,4 @@ Flux.just(1, 2, 3, 4)
     @Override
     public void onComplete() {}
 });
-
-
-`
+> 
